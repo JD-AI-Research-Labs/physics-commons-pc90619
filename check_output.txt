@@ -1,0 +1,23 @@
+states 14930352  scale 16777216
+pass 1  largest rounded residual 4194304
+pass 2  largest rounded residual 3431710
+pass 3  largest rounded residual 2767923
+pass 4  largest rounded residual 2427916
+pass 5  largest rounded residual 2192484
+pass 6  largest rounded residual 2038877
+pass 7  largest rounded residual 1928879
+pass 8  largest rounded residual 1852600
+pass 9  largest rounded residual 1798074
+pass 10  largest rounded residual 1760046
+pass 11  largest rounded residual 1733220
+pass 12  largest rounded residual 1714596
+pass 13  largest rounded residual 1701577
+pass 14  largest rounded residual 1692552
+pass 15  largest rounded residual 1686259
+pass 16  largest rounded residual 1681888
+pass 17  largest rounded residual 1678837
+pass 18  largest rounded residual 1676710
+pass 19  largest rounded residual 1675221
+pass 20  largest rounded residual 1674182
+potential range 115064974 134217728
+PASS
